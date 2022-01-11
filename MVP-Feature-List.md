@@ -1,5 +1,5 @@
 # MVP Feature List
-GoodGameGuides is a clone of GoodReads.com, providing a number of game walkthroughs that users can rate, review collect, and curate.
+GoodGameGuides is a clone of GoodReads.com, providing a number of game walkthroughs that users can rate, review, collect, and curate.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.

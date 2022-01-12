@@ -10,7 +10,7 @@ GoodGameGuides is a clone of GoodReads.com, providing a number of game walkthrou
 
 ## 2. Hosting on Heroku
 
-## 3. Game Guide Walkthrough Page
+## 3. Game Guides
 * All users can view game guides
 * Logged in users can change play status of the game guides on their shelves 
 

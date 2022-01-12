@@ -11,20 +11,23 @@ GoodGameGuides is a clone of GoodReads.com, providing a number of game walkthrou
 ## 2. Hosting on Heroku
 
 ## 3. Game Guides
-* All users can view game guides
-* Logged in users can change play status of the game guides on their shelves 
+* All users can view (read) game guides
+* Logged in users can update play status of the game guides on their shelves
 
-## 4. User Game Guide Shelves
-* Logged in users will have a want to play/have played/currently playing/all status buttons to sort the game guides that are currently being displayed by their shelves
-* Logged in users will have a table displaying the game guides that have been selected from the respective shelf
+## 4. Shelves
+* Logged in users can view the guides on their shelves
+* Logged in users can add game guides to their shelves 
+* Logged in users can delete game guides from their shelves 
+
+* Logged in users can create shelves 
+* Logged in users can edit shelves 
+* Logged in users can delete shelves 
 
 ## 5. Game Guide Reviews
-* Logged in users can leave text reviews for game guides 
-* Logged in users can leave a rating for each game guide (stars or hearts, n out of 5) 
-* Logged in users can edit and delete both their text reviews and their rating out of 5 for the walkthrough
+* Logged in users can create reviews for game guides 
 * All users can view reviews on game guide
-
-
+* Logged in users can update reviews 
+* Logged in users can delete reviews 
 
 ## 6. Production README
 * Brief explanation of what the app is and does.

@@ -16,7 +16,6 @@ GoodGameGuides is a clone of GoodReads.com, providing a number of game walkthrou
 
 ## 4. Shelves
 * Logged in users can view the guides on their shelves
-* Logged in users can add game guides to their shelves 
 * Logged in users can delete game guides from their shelves 
 
 * Logged in users can create shelves 

@@ -81,7 +81,7 @@ later.
         * I can view all the games I've added to my shelves.
             * So that I can easily find guides I'm looking for.
 * As a logged in user I want to be able to view guides on their specified shelves.
-    * When I'm on the `/my-game-guides/status/:id` or `/my-game-guides/custom/:id` page:
+    * When I'm on the `/my-game-guides/statusShelves/:id` or `/my-game-guides/customShelves/:id` page:
         * I can view the games I've placed into said shelf.
             * So that I can easily find guides I'm looking for to leave a review or put it in a different shelf.
 
@@ -93,23 +93,23 @@ later.
 
 ### Updating Custom Shelves
 * As a logged in user I want to be able to edit my custom shelf names.
-    * When I'm on the `/my-game-guides/custom/edit` page:
+    * When I'm on the `/my-game-guides/customShelves/edit` page:
         * I can click "Rename" to change the name of the shelf.
             * So that I can organize guides in my preferred way.
 
 ### Removing Guides from Shelves
 * As a logged in user I want to be able to remove guides from my custom shelves.
-    * When I'm on the `/my-game-guides/custom/:id`:
+    * When I'm on the `/my-game-guides/customShelves/:id`:
         * I can select the 'X' button to remove the guide from the shelf.
             * So that I no longer have to view that guide in this particular shelf.
 * As a logged in user I want to be able to remove a guide from my game guides completely.
-    * When I'm on the `/my-game-guides/status/:id`:
+    * When I'm on the `/my-game-guides/statusShelves/:id`:
         * I can select the 'X' button to remove the guide and my reviews for that guide from the shelf.
             * So that I no longer have that guide associated with my account.
 
 ### Deleting Custom Shelves
 * As a logged in user I want to be able to remove custom shelves.
-    * When I'm on the `/my-game-guides/custom/:id/edit` page:
+    * When I'm on the `/my-game-guides/customShelves/:id/edit` page:
         * I can select the 'X' button to remove the shelf from my list of custom shelves.
             * So that I no longer can see that shelf.
 

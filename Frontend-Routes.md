@@ -41,7 +41,23 @@ Logged out users clicking any of these features only available to logged in user
 
 ## `/my-game-guides`
 
-This page will display all guides in a logged in user's collection in a table. The nav bar with relevant links will be at the top of the page. There will be links to dynamically sort the guides appearing in the table by the type of shelf it's associated with. Users will be able to create new custom shelves dynamically as well. Users will be able to dynamically update the play status of their guides as well as update and delete the guides on their shelf. Links will be displayed in the table to create and edit guide reviews and ratings. 
+This page will display all guides in a logged in user's collection in a table. The nav bar with relevant links will be at the top of the page. 
+
+Users will be able to create new custom shelves dynamically as well as update the play status (shelf), rating, and delete guides from their shelves dynamically. 
+
+Links will be displayed in the table to create and edit guide reviews. There will be links to each of the different shelves that a user has generated in addition to the default shelves available, displaying the relevant guides in each. There will also be a link to a page where users can edit their custom shelves.  
+
+* (routes TBD)
+
+## `/my-game-guides/status/:id`
+
+This page will display all of the guides in a logged in user's collection relevant to the particular status selected (i.e., have played, will play, currently playing) in a table. Users will be able to update the play status (shelf) 
+
+* (routes TBD)
+
+## `/my-game-guides/custom/edit`
+
+This page will display a logged in user's custom shelves. Users can add shelves, edit the name of shelves, and delete their shelves dynamically. 
 
 * (routes TBD)
 

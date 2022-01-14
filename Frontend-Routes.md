@@ -28,8 +28,8 @@ Logged in users can see a nav bar with links to the homepage, guide shelves, and
 * `GET /game-guides/:id`
 * `GET /login`
 * `GET /signup`
-* `GET /my-game-guides/status/:id`
-* `GET /my-game-guides/custom/:id`
+* `GET /my-game-guides/statusShelves/:id`
+* `GET /my-game-guides/customShelves/:id`
 
 ## `/game-guides/:id`
 
@@ -50,13 +50,13 @@ Users will be able to create new custom shelves dynamically as well as update th
 
 Links will be displayed in the table to create and edit guide reviews. There will be links to each of the different shelves that a user has generated in addition to the default shelves available, displaying the relevant guides in each. There will also be a link to a page where users can edit their custom shelves.  
 
-* `GET /my-game-guides/status/:id`
-* `GET /my-game-guides/custom/:id`
-* `GET /my-game-guides/custom/edit`
+* `GET /my-game-guides/statusShelves/:id`
+* `GET /my-game-guides/customShelves/:id`
+* `GET /my-game-guides/customShelves/edit`
 * `GET /games-guides/:id/reviews/new`
 * `GET /reviews/:id/edit`
 
-## `/my-game-guides/status/:id`
+## `/my-game-guides/statusShelves/:id`
 
 This page will display all of the guides in a logged in user's collection relevant to the particular status selected (i.e., have played, will play, currently playing) in a table. The nav bar will be displayed at the top of the page. 
 
@@ -64,18 +64,18 @@ Users will be able to create new custom shelves dynamically as well as update th
 
 Links will be displayed in the table to create and edit guide reviews. There will be links to each of the different shelves that a user has generated in addition to the default shelves available, displaying the relevant guides in each. There will also be a link to a page where users can edit their custom shelves.  
 
-* `GET /my-game-guides/status/:id`
-* `GET /my-game-guides/custom/:id`
-* `GET /my-game-guides/custom/edit`
+* `GET /my-game-guides/statusShelves/:id`
+* `GET /my-game-guides/customShelves/:id`
+* `GET /my-game-guides/customShelves/edit`
 * `GET /games-guides/:id/reviews/new`
 * `GET /reviews/:id/edit`
 
-## `/my-game-guides/custom/edit` 
+## `/my-game-guides/customShelves/edit` 
 
 This page will display a logged in user's custom shelves. Users can add shelves, edit the name of shelves, and delete their shelves dynamically. There is a button to signal completion of editing that redirects to the game guides page.
 
-* `GET /my-game-guides/custom/:id`
-* `GET /my-game-guides/status/:id`
+* `GET /my-game-guides/customShelves/:id`
+* `GET /my-game-guides/statusShelves/:id`
 * `GET /my-game-guides`
 
 ## `/games-guides/:id/reviews/new`

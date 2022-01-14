@@ -7,9 +7,9 @@
 | id          | integer   | not null, primary key     |
 | email       | string    | not null, unique          |
 | fullName    | string    | not null,                 |
-| hashedPassword    | string?   | not null,           |
-| created_at  | datetime  | not null                  |
-| updated-at  | datetime  | not null                  |
+| hashedPassword    | string   | not null,           |
+| createdAt  | datetime  | not null                  |
+| updatedAt  | datetime  | not null                  |
 
 * index on `email, unique: true`
 
@@ -22,9 +22,9 @@
 | author      | string   |                        |
 | releaseDate | dateonly  |                       |
 | publisher     | string  |                       |
-| coverImg    | blob      |                       |
-| created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| coverImg    | string      |                     |
+| createdAt | datetime  | not null              |
+| updatedAt  | datetime  | not null              |
 
 
 ## `Reviews`
@@ -36,18 +36,20 @@
 | reviewText    | text      | not null              |
 | userId        | integer   | not null, foreign key |
 | gameGuideId   | integer   | not null, foreign key |
-| created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| createdAt   | datetime  | not null                |
+| updatedAt    | datetime  | not null              |
 
 * `userId` references `Users` table
 * `gameGuideId` references `GameGuides` table
 
-## `statuses`
+## `Statuses`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null, unique          |
+| createdAt   | datetime  | not null                |
+| updatedAt    | datetime  | not null              |
 
 * index on `email, unique: true`
 
@@ -59,8 +61,8 @@
 | statusId      | integer   | not null, foreign key          |
 | userId        | integer   | not null, foreign key          |
 | gameGuideId   | integer   | not null, foreign key          |
-| created_at    | datetime  | not null                       |
-| updated-at    | datetime  | not null                       |
+| createdAt   | datetime  | not null                |
+| updatedAt    | datetime  | not null              |
 
 * `statusId` references `Statuses` table
 * `userId` references `Users` table
@@ -74,9 +76,8 @@
 | name          | string    | not null               |
 | userId        | integer   | not null, foreign key          |
 | gameGuideId   | integer   | foreign key                    |
-| created_at    | datetime  | not null                       |
-| updated-at    | datetime  | not null                       |
+| createdAt   | datetime  | not null                |
+| updatedAt    | datetime  | not null              |
 
 * `userId` references `Users` table
 * `gameGuideId` references `GameGuides` table
-* index on `name, unique: true`

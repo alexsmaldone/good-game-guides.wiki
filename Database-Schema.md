@@ -1,6 +1,6 @@
 # **Database Schema**
 
-## `users`
+## `Users`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -13,45 +13,45 @@
 
 * index on `email, unique: true`
 
-## `gameGuides`
+## `GameGuides`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| title     | string    | not null              |
-| author      | string   |  |
-| releaseDate     | dateonly    |           |
-| publisher     | string    |             |
-| coverImg    | blob      |               |
+| title     | string    | not null                |
+| author      | string   |                        |
+| releaseDate | dateonly  |                       |
+| publisher     | string  |                       |
+| coverImg    | blob      |                       |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
 
-## `reviews`
+## `Reviews`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| rating      | string    | not null              |
-| reviewText        | text   | not null |
-| userId | integer   | not null, foreign key |
-| gameGuideId | integer | not null, foreign key |
+| rating        | string    | not null              |
+| reviewText    | text      | not null              |
+| userId        | integer   | not null, foreign key |
+| gameGuideId   | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
-* `userId` references `users` table
-* `gameGuideId` references `gameGuides` table
+* `userId` references `Users` table
+* `gameGuideId` references `GameGuides` table
 
 ## `statuses`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| name       | string    | not null, unique          |
+| name        | string    | not null, unique          |
 
 * index on `email, unique: true`
 
-## `statusShelves`
+## `StatusShelves`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -60,13 +60,13 @@
 | userId        | integer   | not null, foreign key          |
 | gameGuideId   | integer   | not null, foreign key          |
 | created_at    | datetime  | not null                       |
-| updated-at    | datetime  | not null              |
+| updated-at    | datetime  | not null                       |
 
-* `statusId` references `statuses` table
-* `userId` references `users` table
-* `gameGuideId` references `gameGuides` table
+* `statusId` references `Statuses` table
+* `userId` references `Users` table
+* `gameGuideId` references `GameGuides` table
 
-## `customShelves`
+## `CustomShelves`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -74,9 +74,9 @@
 | name          | string    | not null, unique               |
 | userId        | integer   | not null, foreign key          |
 | gameGuideId   | integer   | foreign key                    |
-| created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| created_at    | datetime  | not null                       |
+| updated-at    | datetime  | not null                       |
 
-* `userId` references `users` table
-* `gameGuideId` references `gameGuides` table
+* `userId` references `Users` table
+* `gameGuideId` references `GameGuides` table
 * index on `name, unique: true`

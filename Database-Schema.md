@@ -71,7 +71,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| name          | string    | not null, unique               |
+| name          | string    | not null               |
 | userId        | integer   | not null, foreign key          |
 | gameGuideId   | integer   | foreign key                    |
 | created_at    | datetime  | not null                       |

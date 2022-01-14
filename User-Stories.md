@@ -31,7 +31,7 @@
         * I can log out of my account and be redirected to a page displaying log out confirmation and links to the Home page or to Sign in again.
             * So that I can easily log out to keep my information secure.
 
-### Homepage
+## Homepage
 * As an unregistered and unauthorized user, I want to be able to view all the game guides.
    * When I'm on the `/` page:
        * I can browse all the game guides available.

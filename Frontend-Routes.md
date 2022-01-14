@@ -37,7 +37,8 @@ The title, description, and cover art will be prominently displayed, as well as 
 
 Logged out users clicking any of these features only available to logged in users will redirect them to a login page.
 
-* (routes TBD)
+* `GET /games-guides/:id/reviews/new`
+* `GET /reviews/:id/edit`
 
 ## `/my-game-guides`
 
@@ -47,31 +48,41 @@ Users will be able to create new custom shelves dynamically as well as update th
 
 Links will be displayed in the table to create and edit guide reviews. There will be links to each of the different shelves that a user has generated in addition to the default shelves available, displaying the relevant guides in each. There will also be a link to a page where users can edit their custom shelves.  
 
-* (routes TBD)
+* `GET /my-game-guides/status/:id`
+* `GET /my-game-guides/custom/:id`
+* `GET /my-game-guides/status/edit`
+* `GET /my-game-guides/custom/edit`
+* `GET /games-guides/:id/reviews/new`
+* `GET /reviews/:id/edit`
 
 ## `/my-game-guides/status/:id`
 
 This page will display all of the guides in a logged in user's collection relevant to the particular status selected (i.e., have played, will play, currently playing) in a table. Users will be able to update the play status (shelf) 
 
-* (routes TBD)
+* `GET /my-game-guides/status/:id`
+* `GET /my-game-guides/custom/:id`
+* `GET /my-game-guides/status/edit`
+* `GET /my-game-guides/custom/edit`
+* `GET /games-guides/:id/reviews/new`
+* `GET /reviews/:id/edit`
 
-## `/my-game-guides/custom/edit`
+## `/my-game-guides/custom/edit` (API ROUTES??)
 
 This page will display a logged in user's custom shelves. Users can add shelves, edit the name of shelves, and delete their shelves dynamically. 
 
-* (routes TBD)
+* `GET /my-game-guides/custom/:id`
 
 ## `/games-guides/:id/reviews/new`
 
 This page will display a form for logged in users to create a review and rating for a single game guide, which will update the review and rating for the guide in their shelves. A nav bar with relevant links will be displayed at the top of the page.  
 
-* (routes TBD)
+* `POST /reviews`
 
 ## `/reviews/:id/edit`
 
 This page will display a form for logged in users to edit an existing review and rating for a single game guide, which will update the review and rating for the guide in their shelves. A nav bar with relevant links will be displayed at the top of the page.  
 
-* (routes TBD)
+* `POST /reviews`
 
 ## `404 Bad Request`
 

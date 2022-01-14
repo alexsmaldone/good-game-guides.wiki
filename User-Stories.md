@@ -116,18 +116,18 @@ later.
 ## Reviews
 ### Create Reviews
 * As a logged in user, I want to be able to add a review on a game guide. 
-    * When I'm on the `/game-guide/:id/reviews/new` page:
+    * When I'm on the `/game-guides/:id/reviews/new` page:
         * I can click on the number of hearts I want to give the guide.
             * So that I can convey how good of a guide it is.
         * I can write my review in the text-box.
             * So that I can clearly express what I liked/disliked about the guide.
 ### Read Reviews
 * As an unregistered and unauthorized user, I want to be able to read reviews made by registered users on a guide.
-    * When I'm on the `/game-guide/:id` page:
+    * When I'm on the `/game-guides/:id` page:
         * I can scroll through the reviews associated with this guide.
             * So that I can make a decision on whether I should investigate this guide further.
 * As a logged in user, I want to be able to read reviews made by other users on a guide.
-    * When I'm on the `/game-guide/:id` page:
+    * When I'm on the `/game-guides/:id` page:
         * I can scroll through the reviews associated with this guide.
             * So that I can make a decision on whether I should use the guide or not.
 ### Update Reviews

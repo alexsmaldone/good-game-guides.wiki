@@ -42,8 +42,8 @@
            * So that I can find game guides that interest me and interact with them.
 * A a logged in user, I want to be able to preview the guides I have already put in my "currently playing" and "want to play" shelves.
     * When I'm on the `/` page:
-          * I can see the icons of the guides and click on them.
-               * So I can easily go to a certain guide to update its status or leave a review.
+       * I can see the icons of the guides and click on them.
+           * So I can easily go to a certain guide to update its status or leave a review.
 * As a logged in user, I want to be able to preview all of my shelves.
    * When I'm on the `/` page:
        * I can see the total number of guides in each of my shelves and click on a shelf.

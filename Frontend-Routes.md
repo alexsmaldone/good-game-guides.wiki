@@ -28,7 +28,8 @@ Logged in users can see a nav bar with links to the homepage, guide shelves, and
 * `GET /game-guides/:id`
 * `GET /login`
 * `GET /signup`
-* Add links to different shelves 
+* `GET /my-game-guides/status/:id`
+* `GET /my-game-guides/custom/:id`
 
 ## `/game-guides/:id`
 

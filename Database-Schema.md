@@ -1,6 +1,6 @@
 # **Database Schema**
 
-![GGG database diagram](https://user-images.githubusercontent.com/89945390/150032704-19e3cc74-9379-447e-ab65-987eddd0e612.png)
+![Good Game Guides Database Diagram](https://user-images.githubusercontent.com/89945390/150033534-23a8894d-9f89-4c98-911c-540c2d345bab.png)
 
 ## `Users`
 

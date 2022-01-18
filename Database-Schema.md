@@ -1,5 +1,7 @@
 # **Database Schema**
 
+![Good Game Guides database diagram](https://imgur.com/a/hsNIeDq)
+
 ## `Users`
 
 | column name | data type | details                   |

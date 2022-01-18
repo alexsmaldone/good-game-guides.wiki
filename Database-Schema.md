@@ -2,7 +2,6 @@
 
 ![GGG database diagram](https://user-images.githubusercontent.com/89945390/150032704-19e3cc74-9379-447e-ab65-987eddd0e612.png)
 
-
 ## `Users`
 
 | column name | data type | details                   |

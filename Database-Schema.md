@@ -18,10 +18,10 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| title     | string    | not null                |
-| author      | string   |                        |
+| title     | string(255)    | not null                |
+| author      | string(100)   |                        |
 | releaseDate | dateonly  |                       |
-| publisher     | string  |                       |
+| publisher     | string(255)  |                       |
 | coverImg    | string      |                     |
 | createdAt | datetime  | not null              |
 | updatedAt  | datetime  | not null              |
@@ -32,7 +32,7 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| rating        | string    | not null              |
+| rating        | integer    | not null              |
 | reviewText    | text      | not null              |
 | userId        | integer   | not null, foreign key |
 | gameGuideId   | integer   | not null, foreign key |
@@ -73,7 +73,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| name          | string    | not null               |
+| name          | string(50)    | not null               |
 | userId        | integer   | not null, foreign key          |
 | gameGuideId   | integer   | foreign key                    |
 | createdAt   | datetime  | not null                |

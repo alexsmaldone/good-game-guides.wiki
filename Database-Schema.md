@@ -1,7 +1,6 @@
 # **Database Schema**
 
-![Good Game Guides Database Diagram](https://user-images.githubusercontent.com/89945390/150033534-23a8894d-9f89-4c98-911c-540c2d345bab.png)
-
+![Good Game Guides Database Diagram](https://user-images.githubusercontent.com/89945390/150216501-78e1955f-db39-406b-8aa1-72e26bb79234.png)
 ## `Users`
 
 | column name | data type | details                   |

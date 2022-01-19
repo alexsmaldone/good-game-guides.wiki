@@ -7,8 +7,8 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | email       | string(50)    | not null, unique          |
-| fullName    | string(100)    | not null,                 |
-| hashedPassword    | string   | not null,           |
+| fullName    | string(100)    | not null                 |
+| hashedPassword    | string   | not null           |
 | createdAt  | datetime  | not null                  |
 | updatedAt  | datetime  | not null                  |
 
@@ -49,7 +49,7 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| name        | string    | not null, unique          |
+| name        | string(50)    | not null, unique          |
 | createdAt   | datetime  | not null                |
 | updatedAt    | datetime  | not null              |
 

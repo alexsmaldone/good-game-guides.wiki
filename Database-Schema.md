@@ -20,10 +20,11 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| title     | string(255)    | not null                |
-| author      | string(100)   |                        |
-| releaseDate | dateonly  |                       |
-| publisher     | string(255)  |                       |
+| title     | string(255)    | not null           |
+| author      | string(100)   |                   |
+| releaseDate | dateonly   |                       |
+| publisher     | string(255)  |                  |
+| summary      | text       |                   |
 | coverImg    | string      |                     |
 | createdAt | datetime  | not null              |
 | updatedAt  | datetime  | not null              |
